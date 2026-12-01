@@ -4970,6 +4970,7 @@ prop-types@^15.5.8:
 
 "proto-babel-plugin-extract-flow-types@git+ssh://git@github.com/blueflag/proto-babel-plugin-extract-flow-types.git#v0.1":
   version "0.1.1"
+  uid "3384cee89880d8bccd3c27bb734744629dfc342b"
   resolved "git+ssh://git@github.com/blueflag/proto-babel-plugin-extract-flow-types.git#3384cee89880d8bccd3c27bb734744629dfc342b"
   dependencies:
     fs-extra "^4.0.1"
